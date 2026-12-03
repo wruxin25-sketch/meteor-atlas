@@ -2,9 +2,11 @@
 
 **METEOR ATLAS — 穿越宇宙，在此相遇。**
 
+![天外来客球体地图预览](docs/preview.png)
+
 ## 1. 作品链接
 
-- **在线访问地址（GitHub Pages）**：[https://wruxin25-sketch.github.io/meteor-atlas/](https://wruxin25-sketch.github.io/meteor-atlas/)（首次部署验证中）。
+- **在线访问地址（GitHub Pages）**：[https://wruxin25-sketch.github.io/meteor-atlas/](https://wruxin25-sketch.github.io/meteor-atlas/)。
 - **开源代码仓库**：[https://github.com/wruxin25-sketch/meteor-atlas](https://github.com/wruxin25-sketch/meteor-atlas)。
 - **作者信息**：王汝新（202618006010014 / 地理科学与资源研究所）。
 - **作品类型**：在线地图作业；不是实时监测、撞击预报或完整的全球陨石普查。
@@ -96,7 +98,7 @@ OpenAI **ChatGPT / Codex**：用于方案讨论、代码编写、数据清洗脚
 | 7 | 辅助元素齐全 | **已实现**。主标题、带单位质量图例、局部比例尺、投影、来源、年份说明和作者署名齐备。比例尺仅适用于地图中心附近。 |
 | 8 | 交互服务内容、兼容手机 | **已实现并检查**。点击查询、筛选、回放、双视图、导出、键盘和触摸操作；测试窄屏与桌面布局。 |
 | 9 | 体积与运行情况 | **已优化并检查**。Canvas 缓存底图、分组绘点、列表分批渲染；首屏仅加载处理后的数据与本地依赖，原始 CSV 不自动加载。功能测试记录见 `VALIDATION.md`；不承诺所有设备的帧率。 |
-| 10 | 公网链接、仓库自述与数据说明 | **发布后验证**。README、数据说明、清洗脚本和本地测试已准备；GitHub Pages 公网状态以实际部署检查为准。 |
+| 10 | 公网链接、仓库自述与数据说明 | **已发布并检查**。2026-12-03 公网浏览器验收返回 HTTP 200，31,967 条记录加载成功，球体 / 平铺与筛选正常，无资源请求失败和 JavaScript 页面异常；仓库包含 README、数据说明、清洗脚本与测试。 |
 
 ## 本地运行与复现
 
