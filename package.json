@@ -1,0 +1,11 @@
+{
+  "name": "meteor-atlas",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A static meteorite atlas by 王汝新",
+  "scripts": {
+    "test": "node tools/browser-tests.cjs",
+    "data": "node tools/prepare-data.cjs data/source/meteorite-landings.csv data/source/ne_110m_land.geojson"
+  },
+  "devDependencies": {"playwright-core": "1.65.1"}
+}

@@ -1,0 +1,32 @@
+{
+  "title": "NASA Meteorite Landings / Meteoritical Society",
+  "source": "https://data.nasa.gov/dataset/meteorite-landings-api",
+  "download": "https://data.nasa.gov/docs/legacy/meteorite_landings/Meteorite_Landings.csv",
+  "accessed": "2026-12-03",
+  "sha256": "5b4c6a3596f177b3fe8b722e8a7e5f98f05628fe2167ec3bd007acdeb77036b5",
+  "fields": [
+    "id",
+    "name",
+    "class",
+    "mass_g",
+    "observed_fall",
+    "year",
+    "latitude",
+    "longitude",
+    "group"
+  ],
+  "count": 31967,
+  "minYear": 860,
+  "maxYear": 2013,
+  "fell": 1096,
+  "audit": {
+    "sourceRows": 45716,
+    "invalidCoordinates": 7311,
+    "zeroCoordinates": 6214,
+    "invalidYear": 149,
+    "invalidNameType": 75,
+    "invalidStatus": 0,
+    "duplicateIds": 0,
+    "missingMass": 59
+  }
+}
