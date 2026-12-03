@@ -8,7 +8,9 @@
 
 - **在线访问地址（GitHub Pages）**：[https://wruxin25-sketch.github.io/meteor-atlas/](https://wruxin25-sketch.github.io/meteor-atlas/)。
 - **开源代码仓库**：[https://github.com/wruxin25-sketch/meteor-atlas](https://github.com/wruxin25-sketch/meteor-atlas)。
-- **作者信息**：王汝新（202618006010014 / 地理科学与资源研究所）。
+- **作者**：王汝新
+- 学号：202618006010014
+- 培养单位：地理科学与资源研究所
 - **作品类型**：在线地图作业；不是实时监测、撞击预报或完整的全球陨石普查。
 
 ## 2. 作品简介与科学问题
