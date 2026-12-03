@@ -14,3 +14,12 @@
 .filters legend,.filter-grid label,.timeline-controls label,.timeline-controls select,.timeline-controls button{font-size:12px}
 .legend-status{font-size:14px}.legend p,.thought p{font-size:13px}
 @media(max-width:1000px){.right-panel{overflow:visible;padding-right:0}}
+#effects{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.map-heading{justify-content:space-between}
+.effect-options{display:flex;gap:6px;align-items:center;pointer-events:auto}
+.effect-options button{font-size:12px;padding:9px 10px;border:1px solid #ffffff20;border-radius:8px;background:#101b29e6;white-space:nowrap;color:#aabcc9}
+.effect-options button[aria-pressed=true]{color:var(--cyan);border-color:#73d2df55}
+.effect-options #preview-fall{color:var(--gold)}
+.effects-note{position:absolute;bottom:57px;left:0;right:0;text-align:center;font-size:12px;color:#b2d2de;pointer-events:none;text-shadow:0 1px 6px #07101d,0 0 12px #07101d}
+.preview-selected{display:block;width:100%;margin-top:8px;padding:10px;border:1px solid #73d2df55;color:var(--cyan);border-radius:7px;font-size:13px}
+@media(max-width:650px){.effect-options{gap:4px}.effect-options button{font-size:11px;padding:9px 7px}.effects-note{font-size:11px;bottom:56px}.map-heading{gap:7px}.projection-toggle button{padding:8px 11px}}

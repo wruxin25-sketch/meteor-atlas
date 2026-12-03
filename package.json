@@ -5,7 +5,10 @@
   "description": "A static meteorite atlas by 王汝新",
   "scripts": {
     "test": "node tools/browser-tests.cjs",
-    "data": "node tools/prepare-data.cjs data/source/meteorite-landings.csv data/source/ne_110m_land.geojson"
+    "data": "node tools/prepare-data.cjs data/source/meteorite-landings.csv data/source/ne_110m_land.geojson",
+    "test:effects": "node tools/effects-tests.cjs"
   },
-  "devDependencies": {"playwright-core": "1.65.1"}
+  "devDependencies": {
+    "playwright-core": "1.65.1"
+  }
 }
